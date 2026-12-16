@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it. Licenses differ by part: code Apache-2.0 (LICENSE); data, prompts, rubric, verdicts and reports CC BY 4.0 (LICENSE-DATA)."
+title: "Leaky Resolve"
+type: dataset
+date-released: "2026-11-27"
+authors:
+  - family-names: Northaven
+    given-names: "Becky R."
+url: "https://feedtheraccoon.com/projects/leaky-resolve/"
+repository-code: "https://github.com/sequimelectronics/leaky-resolve"
